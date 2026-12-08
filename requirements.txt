@@ -1,0 +1,8 @@
+pandas
+faker
+sqlalchemy
+pymysql
+streamlit
+plotly
+openpyxl
+python-dotenv
